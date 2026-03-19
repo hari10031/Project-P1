@@ -1,0 +1,46 @@
+# ─── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ─── Virtual Environments ────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+
+# ─── IDE / Editor ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ─── RAG App Data (generated at runtime) ─────────────────────
+.chroma_db/
+.bm25_index/
+.cache/
+data/
+logs/
+
+# ─── OS Files ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Streamlit ───────────────────────────────────────────────
+# Keep .streamlit/config.toml but ignore secrets
+.streamlit/secrets.toml
+
+# ─── Misc ────────────────────────────────────────────────────
+*.log
+*.bak
+*.tmp
+.gemini/
